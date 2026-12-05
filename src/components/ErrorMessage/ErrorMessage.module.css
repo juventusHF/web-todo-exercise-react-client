@@ -1,0 +1,7 @@
+.content {
+  margin: 0 0 16px;
+  padding: 8px 12px;
+  color: var(--danger);
+  background-color: #fef2f2;
+  border-radius: var(--radius);
+}

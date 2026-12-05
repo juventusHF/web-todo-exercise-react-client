@@ -1,0 +1,19 @@
+.content {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.name {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.value {
+  margin: 0 0 28px;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}

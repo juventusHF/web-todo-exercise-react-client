@@ -1,0 +1,33 @@
+.content {
+  width: 100%;
+  margin: 24px 0 0;
+  border-collapse: collapse;
+}
+
+.row {
+  cursor: pointer;
+}
+
+.row:hover {
+  background-color: var(--bg);
+}
+
+.name {
+  padding: 12px 8px;
+  font-weight: bold;
+  white-space: nowrap;
+  border-top: 1px solid var(--border);
+}
+
+.value {
+  width: 100%;
+  padding: 12px 8px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+.empty {
+  margin: 24px 0 0;
+  color: var(--muted);
+  text-align: center;
+}

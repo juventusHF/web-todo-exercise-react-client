@@ -1,0 +1,44 @@
+.primary {
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 500;
+  color: white;
+  background-color: var(--accent);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.primary:hover {
+  background-color: var(--accent-hover);
+}
+
+.secondary {
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 500;
+  color: var(--text);
+  background-color: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.secondary:hover {
+  background-color: var(--bg);
+}
+
+.danger {
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 500;
+  color: var(--danger);
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.danger:hover {
+  background-color: #fef2f2;
+}

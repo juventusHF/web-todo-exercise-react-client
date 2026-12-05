@@ -19,16 +19,12 @@ body {
 }
 
 #root {
-  max-width: 560px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 48px 16px;
 }
 
 input {
-  flex: 1;
-  /* drop the browser's default input width so inputs can shrink inside flex rows */
-  width: 0;
-  min-width: 0;
   padding: 8px 12px;
   font: inherit;
   border: 1px solid var(--border);
@@ -40,19 +36,4 @@ input:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px rgb(79 70 229 / 0.15);
-}
-
-button {
-  padding: 8px 14px;
-  font: inherit;
-  font-weight: 500;
-  color: white;
-  background-color: var(--accent);
-  border: 1px solid transparent;
-  border-radius: var(--radius);
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: var(--accent-hover);
 }

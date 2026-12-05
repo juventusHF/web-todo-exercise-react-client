@@ -1,33 +1,32 @@
-import {useState, type FormEvent} from "react";
+import {type SubmitEvent, useState} from "react";
+import {Button} from "../Button/Button.tsx";
 import styles from "./TodoForm.module.css";
 
 type TodoFormProps = {
-    initialName?: string;
-    initialValue?: string;
-    submitLabel: string;
-    onSubmit: (name: string, value: string) => Promise<boolean>;
-    onCancel?: () => void;
+  initialName?: string;
+  initialValue?: string;
+  submitLabel: string;
+  onSubmit: (name: string, value: string) => void;
+  onCancel: () => void;
 }
 
 export function TodoForm({initialName = "", initialValue = "", submitLabel, onSubmit, onCancel}: TodoFormProps) {
-    const [name, setName] = useState(initialName);
-    const [value, setValue] = useState(initialValue);
+  const [name, setName] = useState(initialName);
+  const [value, setValue] = useState(initialValue);
 
-    async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-        event.preventDefault();
-        const succeeded = await onSubmit(name, value);
-        if (succeeded && !initialName && !initialValue) {
-            setName("");
-            setValue("");
-        }
-    }
+  function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
+    event.preventDefault();
+    onSubmit(name, value);
+  }
 
-    return (
-        <form className={styles.content} onSubmit={handleSubmit}>
-            <input placeholder="Name" value={name} onChange={e => setName(e.target.value)} required/>
-            <input placeholder="Value" value={value} onChange={e => setValue(e.target.value)} required/>
-            <button type="submit">{submitLabel}</button>
-            {onCancel && <button className={styles.secondary} type="button" onClick={onCancel}>Cancel</button>}
-        </form>
-    )
+  return (
+    <form className={styles.content} onSubmit={handleSubmit}>
+      <input placeholder="Name" value={name} onChange={e => setName(e.target.value)} required/>
+      <input placeholder="Value" value={value} onChange={e => setValue(e.target.value)} required/>
+      <div className={styles.buttons}>
+        <Button type="submit">{submitLabel}</Button>
+        <Button variant="secondary" onClick={onCancel}>Cancel</Button>
+      </div>
+    </form>
+  );
 }

@@ -1,0 +1,16 @@
+.content {
+  padding: 24px;
+  background-color: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08), 0 8px 24px rgb(0 0 0 / 0.04);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--muted);
+}
+
+.actions {
+  margin-top: 28px;
+}
